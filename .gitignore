@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local database
+.local-postgres/
+
+# Private development resources
+.agents/
+docs/
+
+# Runtime and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
